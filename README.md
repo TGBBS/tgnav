@@ -43,14 +43,19 @@ Telegram 群組, Telegram 機器人, TG 頻道導航, Telegram 搜尋機器人, 
 
 | 名字       | 連結       | 功能描述                                   |
 | :--------- | :------------------------------------------------------------------: | :---------------------------------------- |
-| SOSO   | [@soso](https://t.me/souso?start=a_7621030165)                       | SOSO資源庫 發送關鍵詞搜尋，將"SOSO"新增到暱稱，新增後立刻獲得 0.5 U的空投，每天簽到領取0.01至10U的隨機獎勵。|
-| 新币搜尋 | [@xbso1](https://t.me/xbso1?start=a_7337342691)               | 新币資源庫 發送關鍵詞找到有趣的群、頻道、影片、音樂、電影、新聞 |
-| 搜啦 |  [@soula](https://t.me/soula?start=a_7337342691)               | 搜啦資源庫 發送關鍵詞找到有趣的群、頻道、影片、音樂、電影、新聞 |
-| JISO  | [@jiso](https://t.me/jiso?start=a_7621030165)                     | jiso資源庫 發送關鍵詞搜尋群、頻道、影片等資源，輸入{熱點、原始碼、seo}等獲取資料     |
-| 超級索引  | [@CJSY](https://t.me/CJSY?start=7337342691)                  | 超级索引資源庫 發送詞語即可搜尋關聯群組與頻道資源，老牌搜尋機器人超級索引邀請好友，新人使用直接領取1.88U！！(完成1次有效搜尋)         |
-| Super搜尋       | [@Super](https://t.me/Super?start=ref-7337342691)                |super資源庫 查詢群組、頻道、影視、音樂或機器人         |
-| 神馬搜尋 | [@smss](https://t.me/smss?start=spread_7337342691)                  | 神马資源庫 發送詞語即可搜尋關聯群組與頻道資源，連續簽到一週送2.88USDT        |
-| 快搜 | [@kuai](https://t.me/kuaia?start=a_3DCGPXU)            | 快搜資源庫 發送詞語即可搜尋關聯群組與頻道資源，|
+| SOSO | [@soso](https://t.me/soso?start=a_7621030165) | SOSO資源庫 發送關鍵詞搜尋，將"SOSO"新增到暱稱，新增後立刻獲得 0.5 U的空投，每天簽到領取0.01至10U的隨機獎勵。 |
+| JISO | [@jiso](https://t.me/jiso?start=a_7621030165) | jiso資源庫 發送關鍵詞搜尋群、頻道、影片等資源，輸入{熱點、原始碼、seo}等獲取資料 |
+| 快搜 | [@kuai](https://t.me/kuai?start=a_3I1D4LG) | 快搜資源庫 發送詞語即可搜尋關聯群組與頻道資源。 |
+| 神馬搜尋 | [@smss](https://t.me/smss?start=spread_7621030165) | 神馬資源庫 發送詞語即可搜尋關聯群組與頻道資源，連續簽到一週送2.88USDT |
+| UC搜尋 | [@ucuc](https://t.me/ucuc?start=a_7621030165) | UC資源庫 發送關鍵詞搜尋群組、頻道、影片、音樂等資源 |
+| JSJS搜尋 | [@jsjs](https://t.me/jsjs?start=refA6C94C7C) | JSJS資源庫 發送關鍵詞搜尋群組、頻道、影片等資源 |
+| 蘿蔔搜尋 | [@Robosearchbot](https://t.me/Robosearchbot?start=7621030165) | 蘿蔔資源庫 發送關鍵詞搜尋群組、頻道、影片、音樂等資源 |
+| 海搜 | [@haisouxbot](https://t.me/haisouxbot?start=a_7621030165) | 海搜資源庫 發送關鍵詞搜尋群組、頻道、影片、音樂等資源 |
+| 速搜 | [@ssou](https://t.me/ssou?start=7621030165) | 速搜資源庫 發送關鍵詞快速搜尋群組、頻道與熱點資源 |
+| 中文索引 | [@TeleTop123Bot](https://t.me/TeleTop123Bot?start=7621030165) | 中文索引機器人 發送關鍵詞搜尋中文群組與頻道資源 |
+| 狗搜 | [@DogeIndexBot](https://t.me/DogeIndexBot?start=DGB-725d34004bae467c91ec3daa005d23b4) | 狗搜資源庫 發送關鍵詞搜尋群組、頻道、影片等資源 |
+| JIMU搜尋 | [@jimux](https://t.me/jimux?start=ref_7621030165) | jimu資源庫 發送關鍵詞搜尋群組、頻道、影片等資源 |
+
 
 <br>
 
